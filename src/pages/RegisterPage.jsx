@@ -73,6 +73,10 @@ export default function RegisterPage() {
           {loading ? 'Submitting...' : 'Complete Registration'}
         </button>
       </form>
+
+      <footer className="mt-8 text-center text-xs text-slate-500">
+        prepared by deva tilahun
+      </footer>
     </div>
   );
 }
