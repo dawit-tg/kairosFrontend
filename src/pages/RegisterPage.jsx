@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { CheckCircle2, AlertCircle, User, Layers, Phone, Sparkles } from 'lucide-react';
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
-const BATCH_OPTIONS = ['1st Year (Freshman)', '2nd Year', '3rd Year', '4th Year', '5th Year', 'GC / Graduating Class'];
+const BATCH_OPTIONS = ['Remaidal','1st Year (Freshman)', '2nd Year', '3rd Year', '4th Year', 'GC / Graduating Class'];
 
 export default function RegisterPage() {
   const [form, setForm] = useState({ fullName: '', batch: '', phoneNumber: '' });
